@@ -2,3 +2,5 @@
 vendor/
 tests/_output/*
 .composer.lock
+tests/_support/_generated
+composer.lock
