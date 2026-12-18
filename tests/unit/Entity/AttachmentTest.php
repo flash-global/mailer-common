@@ -7,6 +7,8 @@ use Fei\Service\Mailer\Entity\Attachment;
 
 class AttachmentTest extends Unit
 {
+    use \LegacyAttributeAssertions;
+
     public function testAttachmentFilenameAccessors()
     {
         $attachment = new Attachment(__DIR__ . '/../../_data/dump.sql');
@@ -47,7 +49,7 @@ class AttachmentTest extends Unit
     {
         $attachment = new Attachment(__DIR__ . '/../../_data/dump.sql');
 
-        $this->assertRegExp('/^(.{32})@mailer.generated$/', $attachment->getId());
+        $this->assertMatchesRegularExpression('/^(.{32})@mailer.generated$/', $attachment->getId());
 
         $attachment->setId('test');
         $this->assertEquals('test', $attachment->getId());
