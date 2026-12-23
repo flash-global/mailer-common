@@ -21,7 +21,7 @@
   ],
   "require": {
     "php": "^8.1",
-    "fei/entities": "dev-migration-php-8.5",
+    "fei/entities": "^3.0",
     "egulias/email-validator": "^4.0"
   },
   "require-dev": {
