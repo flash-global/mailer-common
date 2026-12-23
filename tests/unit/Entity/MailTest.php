@@ -8,6 +8,8 @@ use Fei\Service\Mailer\Entity\Mail;
 
 class MailTest extends Unit
 {
+    use \LegacyAttributeAssertions;
+
     public function testSubjectAccessors()
     {
         $mail = new Mail();
